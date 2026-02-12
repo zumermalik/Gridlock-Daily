@@ -9,8 +9,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@devvit/public-api": "^0.10.10",
-    "@devvit/runtime": "^0.10.10",
+    "@devvit/public-api": "latest",
+    "@devvit/runtime": "latest",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
